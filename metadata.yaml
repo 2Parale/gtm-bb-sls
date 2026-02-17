@@ -1,0 +1,5 @@
+homepage: "https://businessleague.com"
+documentation: "https://plugins.businessleague.com"
+versions:
+  - sha: efe9a2437e6cff220ca150587011501546e88455
+    changeNotes: Initial Version
